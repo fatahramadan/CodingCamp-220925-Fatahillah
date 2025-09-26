@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1>PresstoNumeroUno</h1>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="profile.html">Our Profile</a></li>
+    </ul>
+  </nav>
+
+  <header class="banner">
+    <h2 id="welcome-text">Hi , Welcome to Website</h2>
+    <p>Learn more about us below.</p>
+  </header>
+
+  <section class="hq">
+    <h3>Our Headquarter</h3>
+    <div class="hq-list">
+      <div class="circle">Jakarta</div>
+      <div class="circle">Bandung</div>
+      <div class="circle">Surabaya</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h3 style="text-align:center;">Message Us</h3>
+    <form id="message-form">
+      <label>Name:</label>
+      <input type="text" id="name" required />
+
+      <label>Email:</label>
+      <input type="email" id="email" required />
+
+      <label>Phone Number:</label>
+      <input type="tel" id="phone" required />
+
+      <label>Message:</label>
+      <textarea id="message" required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div id="output"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
